@@ -1,0 +1,829 @@
+{
+ "store": "أبو الجوخ 1925",
+ "url": "https://store.primeasset.company/",
+ "currency": "EGP",
+ "updated": "2026-11-30",
+ "flat_shipping_egp": 150,
+ "categories": {
+  "mountain": {
+   "label": "دراجات جبلية",
+   "count": 27,
+   "min_price": 6350,
+   "max_price": 24300
+  },
+  "road": {
+   "label": "دراجات سباق وطريق",
+   "count": 3,
+   "min_price": 13500,
+   "max_price": 16850
+  },
+  "electric": {
+   "label": "دراجات كهربائية",
+   "count": 4,
+   "min_price": 41700,
+   "max_price": 46700
+  },
+  "city": {
+   "label": "دراجات مدينة وهجين",
+   "count": 4,
+   "min_price": 6650,
+   "max_price": 8700
+  },
+  "folding": {
+   "label": "دراجات قابلة للطي",
+   "count": 2,
+   "min_price": 8200,
+   "max_price": 9400
+  },
+  "fat": {
+   "label": "دبابات (Fat Bike)",
+   "count": 1,
+   "min_price": 40500,
+   "max_price": 40500
+  },
+  "kids": {
+   "label": "دراجات أطفال وبناتي",
+   "count": 31,
+   "min_price": 3150,
+   "max_price": 6450
+  },
+  "accessories": {
+   "label": "إكسسوارات وقطع غيار",
+   "count": 5,
+   "min_price": 350,
+   "max_price": 1200
+  }
+ },
+ "products": [
+  {
+   "id": 1900001,
+   "name": "دراجة ماونتن Trinx M136 Pro مقاس 29",
+   "sku": "76079",
+   "brand": "Trinx",
+   "category": "دراجات جبلية",
+   "price": 13700,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900001"
+  },
+  {
+   "id": 1900002,
+   "name": "دراجة ماونتن Trinx M600 مقاس 29",
+   "sku": "77717",
+   "brand": "Trinx",
+   "category": "دراجات جبلية",
+   "price": 14650,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900002"
+  },
+  {
+   "id": 1900003,
+   "name": "عجلة جبلية Rogest D-Max Pro مقاس 10",
+   "sku": "85054",
+   "brand": "Rogest",
+   "category": "دراجات جبلية",
+   "price": 24300,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900003"
+  },
+  {
+   "id": 1900004,
+   "name": "عجلة جبلية Rogest D-Max مقاس 10",
+   "sku": "85053",
+   "brand": "Rogest",
+   "category": "دراجات جبلية",
+   "price": 22550,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900004"
+  },
+  {
+   "id": 1900005,
+   "name": "عجلة ترينكس M500 مقاس 29 جبلية",
+   "sku": "10247",
+   "brand": "Trinx",
+   "category": "دراجات جبلية",
+   "price": 14400,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900005"
+  },
+  {
+   "id": 1900006,
+   "name": "دراجة ماونتن Galaxy M60 ProMax مقاس 29",
+   "sku": "79598",
+   "brand": "Galaxy",
+   "category": "دراجات جبلية",
+   "price": 14850,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900006"
+  },
+  {
+   "id": 1900007,
+   "name": "عجلة جالاكسي M60 بروماكس مقاس 26",
+   "sku": "80231",
+   "brand": "Galaxy",
+   "category": "دراجات جبلية",
+   "price": 13000,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900007"
+  },
+  {
+   "id": 1900008,
+   "name": "دراجة ماونتن Trinx M126 Pro مقاس 29",
+   "sku": "10252",
+   "brand": "Trinx",
+   "category": "دراجات جبلية",
+   "price": 12600,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900008"
+  },
+  {
+   "id": 1900009,
+   "name": "دراجة ماونتن Galaxy ML150 مقاس 26",
+   "sku": "85903",
+   "brand": "Galaxy",
+   "category": "دراجات جبلية",
+   "price": 12400,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900009"
+  },
+  {
+   "id": 1900010,
+   "name": "دراجة ماونتن Galaxy A5 Pro مقاس 26",
+   "sku": "10276",
+   "brand": "Galaxy",
+   "category": "دراجات جبلية",
+   "price": 12100,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900010"
+  },
+  {
+   "id": 1900011,
+   "name": "دراجة ماونتن Galaxy A5 Pro مقاس 24",
+   "sku": "85899",
+   "brand": "Galaxy",
+   "category": "دراجات جبلية",
+   "price": 11850,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900011"
+  },
+  {
+   "id": 1900012,
+   "name": "دراجة ماونتن Galaxy A6 Pro مقاس 26",
+   "sku": "75407",
+   "brand": "Galaxy",
+   "category": "دراجات جبلية",
+   "price": 11250,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900012"
+  },
+  {
+   "id": 1900013,
+   "name": "دراجة ماونتن Trinx M007 مقاس 29",
+   "sku": "85955",
+   "brand": "Trinx",
+   "category": "دراجات جبلية",
+   "price": 11100,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900013"
+  },
+  {
+   "id": 1900014,
+   "name": "دراجة ماونتن Trinx M007 مقاس 26",
+   "sku": "85954",
+   "brand": "Trinx",
+   "category": "دراجات جبلية",
+   "price": 10900,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900014"
+  },
+  {
+   "id": 1900015,
+   "name": "دراجة ماونتن Galaxy MT16 مقاس 29",
+   "sku": "85901",
+   "brand": "Galaxy",
+   "category": "دراجات جبلية",
+   "price": 10800,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900015"
+  },
+  {
+   "id": 1900016,
+   "name": "عجلة جبلية سكاي لاين مقاس 29 (موديل PR360)",
+   "sku": "75636",
+   "brand": "Skyline",
+   "category": "دراجات جبلية",
+   "price": 10700,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900016"
+  },
+  {
+   "id": 1900017,
+   "name": "عجلة جبلية Phoenix Pho26-400 26 مقاس 26",
+   "sku": "97025747",
+   "brand": "Phoenix",
+   "category": "دراجات جبلية",
+   "price": 10550,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900017"
+  },
+  {
+   "id": 1900018,
+   "name": "دراجة ماونتن Galaxy MT16 مقاس 26",
+   "sku": "85900",
+   "brand": "Galaxy",
+   "category": "دراجات جبلية",
+   "price": 10300,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900018"
+  },
+  {
+   "id": 1900019,
+   "name": "دراجة ماونتن Trinx K026 مقاس 26",
+   "sku": "10250",
+   "brand": "Trinx",
+   "category": "دراجات جبلية",
+   "price": 9650,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900019"
+  },
+  {
+   "id": 1900020,
+   "name": "دراجة ماونتن زووم 777 مقاس 24",
+   "sku": "10303",
+   "brand": "Zoom",
+   "category": "دراجات جبلية",
+   "price": 8200,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900020"
+  },
+  {
+   "id": 1900021,
+   "name": "دراجة ماونتن Trinx K01 مقاس 26",
+   "sku": "80855",
+   "brand": "Trinx",
+   "category": "دراجات جبلية",
+   "price": 8200,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900021"
+  },
+  {
+   "id": 1900022,
+   "name": "دراجة ماونتن Zoom 999 مقاس 29",
+   "sku": "40305",
+   "brand": "Zoom",
+   "category": "دراجات جبلية",
+   "price": 7550,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900022"
+  },
+  {
+   "id": 1900023,
+   "name": "دراجة ماونتن BICYSTAR مقاس 24",
+   "sku": "83725",
+   "brand": "Bicystar",
+   "category": "دراجات جبلية",
+   "price": 7150,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900023"
+  },
+  {
+   "id": 1900024,
+   "name": "دراجة ماونتن Bicystar مقاس 26",
+   "sku": "83724",
+   "brand": "Biestar",
+   "category": "دراجات جبلية",
+   "price": 7150,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900024"
+  },
+  {
+   "id": 1900025,
+   "name": "دراجة ماونتن Sirius MT880 مقاس 26",
+   "sku": "68469437",
+   "brand": "Sirius",
+   "category": "دراجات جبلية",
+   "price": 7050,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900025"
+  },
+  {
+   "id": 1900026,
+   "name": "عجلة ريس روكيت مقاس 26",
+   "sku": "85588",
+   "brand": "Race Rocket",
+   "category": "دراجات جبلية",
+   "price": 6800,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900026"
+  },
+  {
+   "id": 1900027,
+   "name": "دراجة ماونتن Phoenix 024 مقاس 24",
+   "sku": "04978250",
+   "brand": "Phoenix",
+   "category": "دراجات جبلية",
+   "price": 6350,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900027"
+  },
+  {
+   "id": 1900029,
+   "name": "دراجة هايبرد Galaxy RL600H مقاس 700C",
+   "sku": "85796-2",
+   "brand": "Galaxy",
+   "category": "دراجات سباق وطريق",
+   "price": 16850,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900029"
+  },
+  {
+   "id": 1900030,
+   "name": "دراجة هايبرد Trinx Free 1.5 مقاس 700C",
+   "sku": "10289",
+   "brand": "Trinx",
+   "category": "دراجات سباق وطريق",
+   "price": 14750,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900030"
+  },
+  {
+   "id": 1900031,
+   "name": "دراجة هايبرد Galaxy RL420H مقاس 700C",
+   "sku": "85895-4",
+   "brand": "Galaxy",
+   "category": "دراجات سباق وطريق",
+   "price": 13500,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900031"
+  },
+  {
+   "id": 1900032,
+   "name": "عجلة كهربائية Galaxy Velopra M830E 26 مقاس 26",
+   "sku": "86012",
+   "brand": "Galaxy",
+   "category": "دراجات كهربائية",
+   "price": 46700,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900032"
+  },
+  {
+   "id": 1900033,
+   "name": "عجلة كهربائية Galaxy Velopra X8 16 مقاس 16",
+   "sku": "86014",
+   "brand": "Galaxy",
+   "category": "دراجات كهربائية",
+   "price": 45900,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900033"
+  },
+  {
+   "id": 1900034,
+   "name": "عجلة كهربائية Galaxy Velopra M200E 20 مقاس 20",
+   "sku": "86013",
+   "brand": "Galaxy",
+   "category": "دراجات كهربائية",
+   "price": 43400,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900034"
+  },
+  {
+   "id": 1900035,
+   "name": "عجلة كهربائية Galaxy Velopra C1 Pro 27.5 مقاس 27.5",
+   "sku": "86011",
+   "brand": "Galaxy",
+   "category": "دراجات كهربائية",
+   "price": 41700,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900035"
+  },
+  {
+   "id": 1900036,
+   "name": "عجلة مدينة Prix 2607 City 26 مقاس 26",
+   "sku": "82798470",
+   "brand": "Prix",
+   "category": "دراجات مدينة وهجين",
+   "price": 8700,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900036"
+  },
+  {
+   "id": 1900037,
+   "name": "دراجة سيتي Trinx Cute 1.0 مقاس 24",
+   "sku": "80206",
+   "brand": "Trinx",
+   "category": "دراجات مدينة وهجين",
+   "price": 7850,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900037"
+  },
+  {
+   "id": 1900038,
+   "name": "دراجة ماونتن Leken مقاس 29",
+   "sku": "71438",
+   "brand": "Leken",
+   "category": "دراجات مدينة وهجين",
+   "price": 7550,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900038"
+  },
+  {
+   "id": 1900039,
+   "name": "دراجة ماونتن LEKEN 1 SP مقاس 24",
+   "sku": "33080192",
+   "brand": "Leken",
+   "category": "دراجات مدينة وهجين",
+   "price": 6650,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900039"
+  },
+  {
+   "id": 1900040,
+   "name": "عجلة قابلة للطي Phoenix 2620 Folding 26 مقاس 26",
+   "sku": "86027",
+   "brand": "Phoenix",
+   "category": "دراجات قابلة للطي",
+   "price": 9400,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900040"
+  },
+  {
+   "id": 1900041,
+   "name": "عجلة قابلة للطي Phoenix 2621 Folding 26 مقاس 26",
+   "sku": "86028",
+   "brand": "Phoenix",
+   "category": "دراجات قابلة للطي",
+   "price": 8200,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900041"
+  },
+  {
+   "id": 1900042,
+   "name": "عجلة دبابة Prix E-Bike Fat 26 مقاس 26",
+   "sku": "86008",
+   "brand": "Prix",
+   "category": "دبابات (Fat Bike)",
+   "price": 40500,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900042"
+  },
+  {
+   "id": 1900043,
+   "name": "عجلة أطفال Milano Bmx 300 20 مقاس 20",
+   "sku": "39998",
+   "brand": "Milano",
+   "category": "دراجات أطفال وبناتي",
+   "price": 6450,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900043"
+  },
+  {
+   "id": 1900044,
+   "name": "عجلة أطفال جي بي M8 مقاس 20",
+   "sku": "79330",
+   "brand": "GB",
+   "category": "دراجات أطفال وبناتي",
+   "price": 5500,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900044"
+  },
+  {
+   "id": 1900045,
+   "name": "عجلة أطفال جي بي M6 مقاس 20",
+   "sku": "74324",
+   "brand": "GB",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4950,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900045"
+  },
+  {
+   "id": 1900046,
+   "name": "عجلة أطفال كاركورا مقاس 20 بتصميم سباقات فيراري",
+   "sku": "10160",
+   "brand": "Ferrari",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4950,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900046"
+  },
+  {
+   "id": 1900047,
+   "name": "عجلة أطفال Kidswin مقاس 16",
+   "sku": "71415",
+   "brand": "Kidswin",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4800,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900047"
+  },
+  {
+   "id": 1900048,
+   "name": "عجلة أطفال GB M8 مقاس 16",
+   "sku": "79329",
+   "brand": "GB",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4600,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900048"
+  },
+  {
+   "id": 1900049,
+   "name": "عجلة أطفال TBT (روديكس 20600) مقاس 20",
+   "sku": "258963151",
+   "brand": "TBT",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4450,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900049"
+  },
+  {
+   "id": 1900050,
+   "name": "عجلة أطفال GB M8 مقاس 12",
+   "sku": "83559",
+   "brand": "GB",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4350,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900050"
+  },
+  {
+   "id": 1900051,
+   "name": "عجلة أطفال TBT (روديكس 20600) مقاس 16",
+   "sku": "24072664",
+   "brand": "TBT",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4200,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900051"
+  },
+  {
+   "id": 1900052,
+   "name": "عجلة بناتي ستيتش مقاس 16",
+   "sku": "10143",
+   "brand": "Stitch",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4200,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900052"
+  },
+  {
+   "id": 1900053,
+   "name": "عجلة بناتي ليتل كوين (روديكس) مقاس 20 لون لافندر",
+   "sku": "77256",
+   "brand": "Little Queen",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4200,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900053"
+  },
+  {
+   "id": 1900054,
+   "name": "عجلة أطفال Leken مقاس 16",
+   "sku": "71432",
+   "brand": "Leken",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4100,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900054"
+  },
+  {
+   "id": 1900055,
+   "name": "عجلة أطفال فيراري نيو جوما مقاس 20 بتصميم سباقات (KARKORA)",
+   "sku": "72122",
+   "brand": "Ferrari",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4100,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900055"
+  },
+  {
+   "id": 1900056,
+   "name": "دراجة أطفال Super Hero مقاس 20",
+   "sku": "80456",
+   "brand": "Super Hero",
+   "category": "دراجات أطفال وبناتي",
+   "price": 4000,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900056"
+  },
+  {
+   "id": 1900057,
+   "name": "عجلة أطفال LEKEN مقاس 12",
+   "sku": "71429",
+   "brand": "Leken",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3950,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900057"
+  },
+  {
+   "id": 1900058,
+   "name": "عجلة أطفال بيج بوس مقاس 20",
+   "sku": "84222",
+   "brand": "Big Boss",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3800,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900058"
+  },
+  {
+   "id": 1900059,
+   "name": "عجلة بناتي برنسيس ديزني 116 مقاس 12",
+   "sku": "81658",
+   "brand": "Princess",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3700,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900059"
+  },
+  {
+   "id": 1900060,
+   "name": "عجلة أطفال Super Hero مقاس 16",
+   "sku": "80455",
+   "brand": "Super Hero",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3700,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900060"
+  },
+  {
+   "id": 1900061,
+   "name": "عجلة أطفال فولكانو مقاس 16",
+   "sku": "84051",
+   "brand": "Volcano",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3700,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900061"
+  },
+  {
+   "id": 1900062,
+   "name": "عجلة أطفال TBT (روديكس 20600) مقاس 12",
+   "sku": "84978",
+   "brand": "TBT",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3650,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900062"
+  },
+  {
+   "id": 1900063,
+   "name": "عجلة أطفال GB SPORT BOY مقاس 20",
+   "sku": "10150",
+   "brand": "GB",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3650,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900063"
+  },
+  {
+   "id": 1900064,
+   "name": "عجلة أطفال BIG BOSS مقاس 16",
+   "sku": "84221",
+   "brand": "Big Boss",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3550,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900064"
+  },
+  {
+   "id": 1900065,
+   "name": "عجلة أطفال GB SPORT BOY مقاس 16",
+   "sku": "10145",
+   "brand": "GB",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3400,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900065"
+  },
+  {
+   "id": 1900066,
+   "name": "عجلة أطفال فولكانو مقاس 12",
+   "sku": "84050",
+   "brand": "Volcano",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3350,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900066"
+  },
+  {
+   "id": 1900067,
+   "name": "عجلة أطفال سوبر هيرو مقاس 12",
+   "sku": "84219",
+   "brand": "Super Hero",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3350,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900067"
+  },
+  {
+   "id": 1900068,
+   "name": "عجلة أطفال GB SPORT BOY مقاس 12",
+   "sku": "10115",
+   "brand": "GB",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3250,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900068"
+  },
+  {
+   "id": 1900069,
+   "name": "عجلة أطفال Good Boy R-300 مقاس 12",
+   "sku": "73910",
+   "brand": "Good Boy",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3250,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900069"
+  },
+  {
+   "id": 1900070,
+   "name": "عجلة أطفال BIG BOSS مقاس 12",
+   "sku": "84220",
+   "brand": "Big Boss",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3150,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900070"
+  },
+  {
+   "id": 1900071,
+   "name": "عجلة أطفال TRINX ريد إلف (Red Elf 1.0) مقاس 12",
+   "sku": "71018",
+   "brand": "Trinx",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3150,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900071"
+  },
+  {
+   "id": 1900072,
+   "name": "عجلة بناتي ليتل كوين مقاس 12",
+   "sku": "77254",
+   "brand": "Little Queen",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3150,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900072"
+  },
+  {
+   "id": 1900073,
+   "name": "عجلة بناتي Bicystar مقاس 12",
+   "sku": "83721",
+   "brand": "Bicystar",
+   "category": "دراجات أطفال وبناتي",
+   "price": 3150,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-1900073"
+  },
+  {
+   "id": 101,
+   "name": "خوذة Trek Bontrager الأصلية خفيفة بتهوية وقفل مغناطيسي",
+   "sku": "ACC-HELMET-01",
+   "brand": "أبو الجوخ 1925",
+   "category": "إكسسوارات وقطع غيار",
+   "price": 1200,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-101"
+  },
+  {
+   "id": 102,
+   "name": "قفل رقمي بخمسة أرقام وواير صلب مضاد للقطع والسرقة",
+   "sku": "ACC-LOCK-05",
+   "brand": "أبو الجوخ 1925",
+   "category": "إكسسوارات وقطع غيار",
+   "price": 650,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-102"
+  },
+  {
+   "id": 103,
+   "name": "طقم كشاف LED أمامي وخلفي قابل للشحن USB بقوة 800 لومن",
+   "sku": "ACC-LIGHTS-USB",
+   "brand": "أبو الجوخ 1925",
+   "category": "إكسسوارات وقطع غيار",
+   "price": 550,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-103"
+  },
+  {
+   "id": 104,
+   "name": "منفاخ يدوي محمول من ألومنيوم مع عداد ضغط باروميتر",
+   "sku": "ACC-PUMP-BARO",
+   "brand": "أبو الجوخ 1925",
+   "category": "إكسسوارات وقطع غيار",
+   "price": 450,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-104"
+  },
+  {
+   "id": 105,
+   "name": "حامل زمزمية ألومنيوم طيران خفيف مع زمزمية عازلة سعة 750 مل",
+   "sku": "ACC-BOTTLE-SET",
+   "brand": "أبو الجوخ 1925",
+   "category": "إكسسوارات وقطع غيار",
+   "price": 350,
+   "in_stock": true,
+   "url": "https://store.primeasset.company/product-105"
+  }
+ ]
+}

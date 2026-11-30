@@ -3,378 +3,401 @@
  "redirects": [
   {
    "source": "/product-1700101",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1700102",
-   "destination": "/shop",
+   "destination": "/product-1900002",
    "permanent": true
   },
   {
    "source": "/product-1700104",
-   "destination": "/shop",
+   "destination": "/category-road",
    "permanent": true
   },
   {
    "source": "/product-1700103",
-   "destination": "/shop",
+   "destination": "/product-1900005",
    "permanent": true
   },
   {
    "source": "/product-1700106",
-   "destination": "/shop",
+   "destination": "/product-1900010",
    "permanent": true
   },
   {
    "source": "/product-1700107",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1700108",
-   "destination": "/shop",
+   "destination": "/product-1900018",
    "permanent": true
   },
   {
    "source": "/product-1700105",
-   "destination": "/shop",
+   "destination": "/product-1900001",
    "permanent": true
   },
   {
    "source": "/product-1700109",
-   "destination": "/shop",
+   "destination": "/product-1900017",
    "permanent": true
   },
   {
    "source": "/product-1700110",
-   "destination": "/shop",
+   "destination": "/category-fat",
    "permanent": true
   },
   {
    "source": "/product-1700111",
-   "destination": "/shop",
+   "destination": "/product-1900043",
    "permanent": true
   },
   {
    "source": "/product-1700112",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1700113",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1189653",
-   "destination": "/shop",
+   "destination": "/product-1900001",
    "permanent": true
   },
   {
    "source": "/product-1189697",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1189711",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1189712",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1189713",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1189715",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1189716",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1189718",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1190074",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1190076",
-   "destination": "/shop",
+   "destination": "/product-1900020",
    "permanent": true
   },
   {
    "source": "/product-1190077",
-   "destination": "/shop",
+   "destination": "/product-1900020",
    "permanent": true
   },
   {
    "source": "/product-1190082",
-   "destination": "/shop",
+   "destination": "/product-1900001",
    "permanent": true
   },
   {
    "source": "/product-1190088",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1190090",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1190093",
-   "destination": "/shop",
+   "destination": "/category-fat",
    "permanent": true
   },
   {
    "source": "/product-1190095",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1190100",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1190102",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1195103",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1198891",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1198965",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1198966",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1198971",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1198973",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1198974",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1198976",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1199234",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1201500",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1201501",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1201504",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1201505",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1201506",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1201507",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1201508",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1516235",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516237",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516238",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516239",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516242",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516247",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516250",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516255",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516335",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1516337",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1581338",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1581341",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1581344",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1611369",
-   "destination": "/shop",
+   "destination": "/category-kids",
    "permanent": true
   },
   {
    "source": "/product-1668524",
-   "destination": "/shop",
+   "destination": "/category-road",
    "permanent": true
   },
   {
    "source": "/product-1668533",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668541",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668543",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668545",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668547",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668559",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668565",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668568",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668571",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668575",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668580",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1668605",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
   },
   {
    "source": "/product-1670341",
-   "destination": "/shop",
+   "destination": "/category-mountain",
    "permanent": true
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    },
+    {
+     "key": "Permissions-Policy",
+     "value": "camera=(), microphone=(), geolocation=()"
+    },
+    {
+     "key": "X-Frame-Options",
+     "value": "SAMEORIGIN"
+    }
+   ]
   }
  ]
 }

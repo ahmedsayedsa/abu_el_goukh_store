@@ -36,7 +36,10 @@
         .prose-custom li { margin-bottom: 0.5rem; line-height: 1.75; color: #444444; }
         .prose-custom strong { color: #111111; font-weight: 700; }
         .tab-btn.active { background-color: #CC0000; color: #FFFFFF; border-color: #CC0000; }
-    </style>
+    
+:focus-visible{outline:2px solid #1a7f64!important;outline-offset:2px}
+@media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
+</style>
 
     <!-- Structured Data (Schema.org) -->
     <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"Blog","@id":"https://store.primeasset.company/blog.html","name":"مدونة ودليل أبو الجوخ للدراجات الهوائية","description":"مقالات متخصصة في اختيار وصيانة ومقاسات الدراجات في مصر","publisher":{"@type":"Organization","name":"أبو الجوخ 1925","logo":"https://store.primeasset.company/abu_el_goukh_logo.png"}}]}</script>
@@ -48,36 +51,36 @@
         <div class="max-w-7xl mx-auto flex items-center justify-between">
             <div class="flex items-center gap-3 text-white/80">
                 <span class="flex items-center gap-1.5">
-                    <span class="text-emerald-400">🚚</span>
+                    <span class="text-emerald-400"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><rect x="1" y="3" width="15" height="13" rx="1"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg></span>
                     <span>شحن سريع لجميع محافظات مصر • تجميع وضبط يدوي معتمد 100%</span>
                 </span>
                 <span class="text-white/30">•</span>
                 <span class="flex items-center gap-1.5">
-                    <span>🛡️</span>
+                    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
                     <span>ضمان وصيانة معتمدة من توكيل أبو الجوخ 1925</span>
                 </span>
             </div>
             <div class="flex items-center gap-4 text-white/75 font-semibold">
-                <a href="/track-order" class="hover:text-white transition flex items-center gap-1">📦 تتبع طلبك</a>
+                <a href="/track-order" class="hover:text-white transition flex items-center gap-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M21 8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z"/><path d="m3.3 7 8.7 5 8.7-5"/><path d="M12 22V12"/></svg> تتبع طلبك</a>
                 <span>•</span>
                 <a href="/returns-policy" class="hover:text-white transition">الاسترجاع والضمان</a>
                 <span>•</span>
                 <a href="/about" class="hover:text-white transition">تاريخ 1925</a>
                 <span>•</span>
-                <a href="/#locations" class="hover:text-white transition">📍 مقر الفرع</a>
+                <a href="/#locations" class="hover:text-white transition"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> مقر الفرع</a>
             </div>
         </div>
     </div>
 
     <!-- MAIN NAVIGATION BAR -->
-    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-trek-border shadow-sm transition-all">
+    <header class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-trek-border shadow-sm transition">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex items-center justify-between h-16 sm:h-20 gap-4">
                 
                 <!-- Logo & Heritage Badge -->
                 <div class="flex items-center gap-3 sm:gap-6 flex-shrink-0">
                     <a href="/" class="flex items-center gap-2.5 sm:gap-3.5 group">
-                        <img loading="lazy" src="abu_el_goukh_logo.png" alt="أبو الجوخ" class="h-10 sm:h-12 w-auto object-contain rounded-md transition-transform group-hover:scale-105 drop-shadow-sm">
+                        <img loading="lazy" src="abu_el_goukh_logo.png" alt="أبو الجوخ" class="h-10 sm:h-12 w-auto object-contain rounded-md transition-transform drop-shadow-sm">
                         <div class="hidden sm:block border-r border-trek-border pr-3">
                             <span class="font-black text-lg lg:text-xl tracking-tight text-trek-black block leading-none">أبو الجوخ</span>
                             <span class="text-[9px] uppercase tracking-wider text-trek-red font-black num-font block mt-0.5">EST. 1925 • التوكيل المعتمد</span>
@@ -93,10 +96,10 @@
                         <span class="bg-trek-red text-white text-[9px] font-black px-1.5 py-0.5 rounded-full num-font">80</span>
                     </a>
                     <a href="#size-calculator" class="hover:text-trek-red transition flex items-center gap-1.5 text-trek-black">
-                        <span>🎯 حاسبة المقاس</span>
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> حاسبة المقاس</span>
                     </a>
                     <a href="/blog" class="text-trek-red font-black flex items-center gap-1">
-                        <span>📖 المدونة والأدلة</span>
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg> المدونة والأدلة</span>
                     </a>
                     <a href="/track-order" class="hover:text-trek-red transition text-trek-gray hover:text-trek-black">
                         <span>تتبع طلبك</span>
@@ -106,7 +109,7 @@
                 <!-- Actions -->
                 <div class="flex items-center gap-2 sm:gap-3 flex-shrink-0">
                     <a href="/shop" class="py-2.5 px-4 rounded-xl bg-trek-red hover:bg-red-700 text-white text-xs font-bold transition shadow hidden sm:inline-flex items-center gap-1.5">
-                        <span>تصفح الأسطول 🚲</span>
+                        <span>تصفح الأسطول <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg></span>
                     </a>
                     <a href="https://wa.me/201114767140" target="_blank" class="inline-flex items-center gap-2 bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold py-2.5 px-4 rounded-xl transition shadow-sm">
                         <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.007c.109.005.253-.042.395.299.144.347.491 1.199.534 1.286.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86.174.086.275.072.376-.043.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.043.073.043.419-.101.824z"/></svg>
@@ -134,10 +137,10 @@
                 </p>
                 <div class="pt-2 flex flex-wrap gap-3">
                     <a href="#size-calculator" class="bg-trek-red hover:bg-red-700 text-white text-xs sm:text-sm font-bold py-2.5 px-5 rounded-xl transition inline-flex items-center gap-2 shadow-lg">
-                        <span>🎯 جرب حاسبة المقاسات التفاعلية</span>
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="12" cy="12" r="10"/><circle cx="12" cy="12" r="6"/><circle cx="12" cy="12" r="2"/></svg> جرب حاسبة المقاسات التفاعلية</span>
                     </a>
                     <a href="#articles-grid" class="bg-white/10 hover:bg-white/20 text-white text-xs sm:text-sm font-bold py-2.5 px-5 rounded-xl transition inline-flex items-center gap-2">
-                        <span>📖 تصفح المقالات والأدلة</span>
+                        <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M12 7v14"/><path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z"/></svg> تصفح المقالات والأدلة</span>
                     </a>
                 </div>
             </div>
@@ -152,7 +155,7 @@
                 <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-6 pb-8 border-b border-gray-100">
                     <div>
                         <div class="inline-flex items-center gap-2 text-trek-red font-black text-xs uppercase mb-1">
-                            <span>⚡ أداة ذكية</span>
+                            <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg> أداة ذكية</span>
                             <span>•</span>
                             <span>خوارزمية أبو الجوخ المعتمدة</span>
                         </div>
@@ -160,7 +163,7 @@
                         <p class="text-xs sm:text-sm text-trek-gray mt-1">أدخل طولك بالسنتيمتر لتحديد مقاس الجنط والشاسيه المناسب فوراً</p>
                     </div>
                     <div class="flex items-center gap-2 bg-trek-lightgray px-4 py-2 rounded-2xl border border-gray-200">
-                        <span class="text-2xl">🚲</span>
+                        <span class="text-2xl"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg></span>
                         <span class="text-xs font-bold text-trek-black">مطابقة فورية مع 67 موديل متوفر</span>
                     </div>
                 </div>
@@ -247,13 +250,13 @@
                         📐 أدلة المقاسات
                     </button>
                     <button onclick="filterCategory('comparisons')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold border border-trek-border bg-white text-trek-black hover:border-trek-red transition">
-                        🚴‍♂️ مقارنات الأنواع
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg>‍♂️ مقارنات الأنواع
                     </button>
                     <button onclick="filterCategory('maintenance')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold border border-trek-border bg-white text-trek-black hover:border-trek-red transition">
                         ⚙️ الصيانة والدعم
                     </button>
                     <button onclick="filterCategory('kids')" class="tab-btn px-4 py-2 rounded-xl text-xs font-bold border border-trek-border bg-white text-trek-black hover:border-trek-red transition">
-                        👶 عجلات الأطفال
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></svg> عجلات الأطفال
                     </button>
                 </div>
             </div>
@@ -262,7 +265,7 @@
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
                 
                 <!-- ARTICLE CARD 1: Sizing Guide -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="sizing">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="sizing">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-trek-red text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل شامل</span>
@@ -289,14 +292,14 @@
                 </article>
 
                 <!-- ARTICLE CARD 2: Comparison Guide -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="comparisons">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="comparisons">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-amber-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">مقارنة فنية</span>
                             <span class="text-xs text-white/70 font-semibold num-font">⏱️ قراءة 4 دقائق</span>
                         </div>
                         <div class="z-10">
-                            <span class="text-xs text-amber-400 font-bold block mb-1">🚴‍♂️ مقارنات الأنواع</span>
+                            <span class="text-xs text-amber-400 font-bold block mb-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg>‍♂️ مقارنات الأنواع</span>
                             <h3 class="text-xl sm:text-2xl font-black text-white group-hover:text-red-400 transition">الدراجات الجبلية (MTB) أم دراجات الطرق (Road) أم الهايبرد؟ أيهم الأنسب لشوارع مصر؟</h3>
                         </div>
                         <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
@@ -316,7 +319,7 @@
                 </article>
 
                 <!-- ARTICLE CARD 3: Maintenance Guide -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="maintenance">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="maintenance">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-emerald-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل عملي</span>
@@ -343,14 +346,14 @@
                 </article>
 
                 <!-- ARTICLE CARD 4: Kids Bikes Guide -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="kids">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="kids">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-purple-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل الآباء</span>
                             <span class="text-xs text-white/70 font-semibold num-font">⏱️ قراءة 4 دقائق</span>
                         </div>
                         <div class="z-10">
-                            <span class="text-xs text-purple-300 font-bold block mb-1">👶 عجلات الأطفال</span>
+                            <span class="text-xs text-purple-300 font-bold block mb-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></svg> عجلات الأطفال</span>
                             <h3 class="text-xl sm:text-2xl font-black text-white group-hover:text-red-400 transition">دليل أولياء الأمور: كيف تختار أول عجلة آمنة ومتينة لطفلك (من 3 حتى 12 سنة)؟</h3>
                         </div>
                         <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
@@ -370,7 +373,7 @@
                 </article>
 
                 <!-- ARTICLE CARD 5: Prices 2026 -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="sizing">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="sizing">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-trek-red text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل أسعار 2026</span>
@@ -397,14 +400,14 @@
                 </article>
 
                 <!-- ARTICLE CARD 6: Trinx Guide -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="comparisons">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="comparisons">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-amber-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل الشراء</span>
                             <span class="text-xs text-white/70 font-semibold num-font">⏱️ قراءة 5 دقائق</span>
                         </div>
                         <div class="z-10">
-                            <span class="text-xs text-amber-400 font-bold block mb-1">🚲 ماركات وموديلات</span>
+                            <span class="text-xs text-amber-400 font-bold block mb-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg> ماركات وموديلات</span>
                             <h3 class="text-xl sm:text-2xl font-black text-white group-hover:text-red-400 transition">إزاي تختار عجلة ترينكس المناسبة ليك؟ دليل الشراء الكامل</h3>
                         </div>
                         <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
@@ -424,14 +427,14 @@
                 </article>
 
                 <!-- ARTICLE CARD 7: Home Maintenance -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="maintenance">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="maintenance">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-emerald-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">صيانة منزلية</span>
                             <span class="text-xs text-white/70 font-semibold num-font">⏱️ قراءة 7 دقائق</span>
                         </div>
                         <div class="z-10">
-                            <span class="text-xs text-emerald-400 font-bold block mb-1">🔧 الصيانة والإصلاح</span>
+                            <span class="text-xs text-emerald-400 font-bold block mb-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg> الصيانة والإصلاح</span>
                             <h3 class="text-xl sm:text-2xl font-black text-white group-hover:text-red-400 transition">صيانة العجلة في البيت: 10 خطوات بسيطة تحافظ على دراجتك</h3>
                         </div>
                         <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
@@ -450,14 +453,14 @@
                     </div>
                 </article>
                 <!-- ARTICLE CARD: blog-bike-size-guide -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="sizing">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="sizing">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-trek-red text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل المقاسات</span>
                             <span class="text-xs text-white/70 font-semibold num-font">⏱️ قراءة 6 دقائق</span>
                         </div>
                         <div class="z-10">
-                            <span class="text-xs text-amber-400 font-bold block mb-1">📏 دليل المقاسات</span>
+                            <span class="text-xs text-amber-400 font-bold block mb-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M21.3 15.3a2.4 2.4 0 0 1 0 3.4l-2.6 2.6a2.4 2.4 0 0 1-3.4 0L2.7 8.7a2.41 2.41 0 0 1 0-3.4l2.6-2.6a2.41 2.41 0 0 1 3.4 0Z"/><path d="m14.5 12.5 2-2"/><path d="m11.5 9.5 2-2"/><path d="m8.5 6.5 2-2"/><path d="m17.5 15.5 2-2"/></svg> دليل المقاسات</span>
                             <h3 class="text-xl sm:text-2xl font-black text-white group-hover:text-red-400 transition">مقاس العجلة المناسب لطولك: الجدول الكامل للكبار والأطفال</h3>
                         </div>
                         <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
@@ -476,14 +479,14 @@
                     </div>
                 </article>
                 <!-- ARTICLE CARD: blog-bike-care-basics -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="maintenance">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="maintenance">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-emerald-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">صيانة</span>
                             <span class="text-xs text-white/70 font-semibold num-font">⏱️ قراءة 6 دقائق</span>
                         </div>
                         <div class="z-10">
-                            <span class="text-xs text-amber-400 font-bold block mb-1">🔧 صيانة</span>
+                            <span class="text-xs text-amber-400 font-bold block mb-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg> صيانة</span>
                             <h3 class="text-xl sm:text-2xl font-black text-white group-hover:text-red-400 transition">صيانة العجلة الأساسية: روتين أسبوعي وشهري يطوّل عمر عجلتك</h3>
                         </div>
                         <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
@@ -502,14 +505,14 @@
                     </div>
                 </article>
                 <!-- ARTICLE CARD: blog-bike-installments -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="sizing">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="sizing">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-amber-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">تقسيط</span>
                             <span class="text-xs text-white/70 font-semibold num-font">⏱️ قراءة 5 دقائق</span>
                         </div>
                         <div class="z-10">
-                            <span class="text-xs text-amber-400 font-bold block mb-1">💳 تقسيط</span>
+                            <span class="text-xs text-amber-400 font-bold block mb-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><rect width="20" height="14" x="2" y="5" rx="2"/><line x1="2" x2="22" y1="10" y2="10"/></svg> تقسيط</span>
                             <h3 class="text-xl sm:text-2xl font-black text-white group-hover:text-red-400 transition">عايز تقسّط عجلتك؟ الأنظمة المتاحة عند أبو الجوخ خطوة بخطوة</h3>
                         </div>
                         <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
@@ -528,7 +531,7 @@
                     </div>
                 </article>
                 <!-- ARTICLE CARD: blog-city-vs-mountain -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="comparisons">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="comparisons">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-purple-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل الشراء</span>
@@ -554,7 +557,7 @@
                     </div>
                 </article>
                 <!-- ARTICLE CARD: blog-kids-bike-prices -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="kids">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="kids">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-amber-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل الشراء</span>
@@ -581,14 +584,14 @@
                 </article>
 
                 <!-- ARTICLE CARD: blog-trinx-prices -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="comparisons">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="comparisons">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-amber-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل الشراء</span>
                             <span class="text-xs text-white/70 font-semibold num-font">⏱️ قراءة 6 دقائق</span>
                         </div>
                         <div class="z-10">
-                            <span class="text-xs text-amber-400 font-bold block mb-1">🚲 ماركات وموديلات</span>
+                            <span class="text-xs text-amber-400 font-bold block mb-1"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg> ماركات وموديلات</span>
                             <h3 class="text-xl sm:text-2xl font-black text-white group-hover:text-red-400 transition">أسعار عجل ترينكس في مصر 2026: سعر كل موديل مقاس 26 و29</h3>
                         </div>
                         <div class="absolute -right-10 -bottom-10 w-44 h-44 bg-white/5 rounded-full blur-xl pointer-events-none"></div>
@@ -608,7 +611,7 @@
                 </article>
 
                 <!-- ARTICLE CARD: blog-best-speed-bikes -->
-                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition-all duration-300 flex flex-col group" data-category="comparisons">
+                <article class="article-card bg-white rounded-3xl border border-trek-border overflow-hidden hover:shadow-xl transition duration-300 flex flex-col group" data-category="comparisons">
                     <div class="h-56 bg-gradient-to-tr from-trek-charcoal to-gray-800 p-8 flex flex-col justify-between text-white relative overflow-hidden">
                         <div class="flex items-center justify-between z-10">
                             <span class="bg-purple-600 text-white text-[10px] font-black px-3 py-1 rounded-full uppercase">دليل الشراء</span>
@@ -666,10 +669,10 @@
                     </div>
                     <div class="flex items-center gap-3 w-full sm:w-auto">
                         <a href="/shop" class="flex-1 sm:flex-initial bg-trek-red hover:bg-red-700 text-white text-xs font-bold py-3 px-5 rounded-xl transition text-center shadow">
-                            تصفح المتجر 🚲
+                            تصفح المتجر <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg>
                         </a>
                         <a href="https://wa.me/201114767140" target="_blank" class="flex-1 sm:flex-initial bg-emerald-600 hover:bg-emerald-700 text-white text-xs font-bold py-3 px-5 rounded-xl transition text-center">
-                            واتساب 💬
+                            واتساب <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
                         </a>
                     </div>
                 </div>
@@ -686,7 +689,7 @@
                 <span class="inline-block bg-trek-red/10 text-trek-red text-xs font-black px-3 py-1 rounded-full mb-3">📐 دليل المقاسات الشامل</span>
                 <h2 class="text-2xl sm:text-4xl font-black text-trek-black mb-4">دليل المقاسات الشامل (2026): كيف تختار مقاس الدراجة المناسب لطولك وسنك؟</h2>
                 <div class="flex items-center gap-4 text-xs text-gray-500 pb-6 border-b border-gray-100 mb-6">
-                    <span>✍️ إعداد: فريق الدعم الفني لأبو الجوخ</span>
+                    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> إعداد: فريق الدعم الفني لأبو الجوخ</span>
                     <span>•</span>
                     <span>⏱️ وقت القراءة: 5 دقائق</span>
                     <span>•</span>
@@ -783,10 +786,10 @@
         <!-- ARTICLE 2: COMPARISON -->
         <template id="template-article-comparison">
             <div>
-                <span class="inline-block bg-amber-600/10 text-amber-600 text-xs font-black px-3 py-1 rounded-full mb-3">🚴‍♂️ مقارنة الأنواع والموديلات</span>
+                <span class="inline-block bg-amber-600/10 text-amber-600 text-xs font-black px-3 py-1 rounded-full mb-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg>‍♂️ مقارنة الأنواع والموديلات</span>
                 <h2 class="text-2xl sm:text-4xl font-black text-trek-black mb-4">الدراجات الجبلية (MTB) أم دراجات الطرق (Road) أم الهايبرد؟ أيهم الأنسب لشوارع مصر؟</h2>
                 <div class="flex items-center gap-4 text-xs text-gray-500 pb-6 border-b border-gray-100 mb-6">
-                    <span>✍️ إعداد: مهندسو أبو الجوخ 1925</span>
+                    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> إعداد: مهندسو أبو الجوخ 1925</span>
                     <span>•</span>
                     <span>⏱️ وقت القراءة: 4 دقائق</span>
                     <span>•</span>
@@ -832,7 +835,7 @@
                 <span class="inline-block bg-emerald-600/10 text-emerald-600 text-xs font-black px-3 py-1 rounded-full mb-3">⚙️ الصيانة المنزلية</span>
                 <h2 class="text-2xl sm:text-4xl font-black text-trek-black mb-4">صيانة الدراجة في المنزل: 5 خطوات لإطالة عمر دراجتك وضبط سرعات شيمانو</h2>
                 <div class="flex items-center gap-4 text-xs text-gray-500 pb-6 border-b border-gray-100 mb-6">
-                    <span>✍️ إعداد: كبار فنيي ورش أبو الجوخ</span>
+                    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> إعداد: كبار فنيي ورش أبو الجوخ</span>
                     <span>•</span>
                     <span>⏱️ وقت القراءة: 6 دقائق</span>
                     <span>•</span>
@@ -874,10 +877,10 @@
         <!-- ARTICLE 4: KIDS -->
         <template id="template-article-kids">
             <div>
-                <span class="inline-block bg-purple-600/10 text-purple-600 text-xs font-black px-3 py-1 rounded-full mb-3">👶 دليل أولياء الأمور</span>
+                <span class="inline-block bg-purple-600/10 text-purple-600 text-xs font-black px-3 py-1 rounded-full mb-3"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M9 12h.01"/><path d="M15 12h.01"/><path d="M10 16c.5.3 1.2.5 2 .5s1.5-.2 2-.5"/><path d="M19 6.3a9 9 0 0 1 1.8 3.9 2 2 0 0 1 0 3.6 9 9 0 0 1-17.6 0 2 2 0 0 1 0-3.6A9 9 0 0 1 12 3c2 0 3.5 1.1 3.5 2.5s-.9 2.5-2 2.5c-.8 0-1.5-.4-1.5-1"/></svg> دليل أولياء الأمور</span>
                 <h2 class="text-2xl sm:text-4xl font-black text-trek-black mb-4">دليل أولياء الأمور: كيف تختار أول عجلة آمنة ومتينة لطفلك (من 3 حتى 12 سنة)؟</h2>
                 <div class="flex items-center gap-4 text-xs text-gray-500 pb-6 border-b border-gray-100 mb-6">
-                    <span>✍️ إعداد: قسم سلامة الأطفال بأبو الجوخ</span>
+                    <span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg> إعداد: قسم سلامة الأطفال بأبو الجوخ</span>
                     <span>•</span>
                     <span>⏱️ وقت القراءة: 4 دقائق</span>
                     <span>•</span>
@@ -921,9 +924,9 @@
                         الاسم الأعرق في عالم الدراجات بمصر منذ 100 عام. شاسيه أصلي، سرعات شيمانو، فحص وتجميع يدوي وضمان استرجاع 14 يوماً.
                     </p>
                     <div class="text-[11px] text-white/70 space-y-1">
-                        <div>📍 متجر إلكتروني معتمد • شحن لكافة محافظات مصر</div>
-                        <div>📞 خدمة العملاء والمبيعات: <a href="tel:01114767140" class="num-font text-white font-bold hover:underline">01114767140</a></div>
-                        <div>✉️ البريد الإلكتروني: <a href="mailto:sales@dotsadv.com" class="num-font text-white/80 hover:text-white hover:underline">sales@dotsadv.com</a></div>
+                        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0"/><circle cx="12" cy="10" r="3"/></svg> متجر إلكتروني معتمد • شحن لكافة محافظات مصر</div>
+                        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg> خدمة العملاء والمبيعات: <a href="tel:01114767140" class="num-font text-white font-bold hover:underline">01114767140</a></div>
+                        <div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" style="width:1.05em;height:1.05em;display:inline-block;vertical-align:-0.15em" aria-hidden="true"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg> البريد الإلكتروني: <a href="mailto:sales@dotsadv.com" class="num-font text-white/80 hover:text-white hover:underline">sales@dotsadv.com</a></div>
                     </div>
                 </div>
 
@@ -973,7 +976,7 @@
     <a 
         href="https://wa.me/201114767140?text=مرحباً،%20أود%20الاستفسار%20عن%20مقاسات%20الدراجات" 
         target="_blank" 
-        class="fixed bottom-6 left-6 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-full flex items-center justify-center shadow-2xl transition-all duration-300 hover:scale-110 group" 
+        class="fixed bottom-6 left-6 z-50 w-14 h-14 bg-[#25D366] hover:bg-[#20ba59] text-white rounded-full flex items-center justify-center shadow-2xl transition duration-300 group" 
         title="تواصل معنا عبر واتساب"
         aria-label="WhatsApp"
     >

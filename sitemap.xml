@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 <url><loc>https://store.primeasset.company/</loc><lastmod>2026-12-15</lastmod><priority>1.0</priority></url>
 <url><loc>https://store.primeasset.company/shop</loc><lastmod>2026-12-15</lastmod><priority>0.9</priority></url>
-<url><loc>https://store.primeasset.company/blog</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://store.primeasset.company/blog</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://store.primeasset.company/warranty</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://store.primeasset.company/shipping</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
 <url><loc>https://store.primeasset.company/returns-policy</loc><lastmod>2026-11-30</lastmod><priority>0.6</priority></url>
@@ -16,18 +16,19 @@
 <url><loc>https://store.primeasset.company/category-kids</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://store.primeasset.company/category-fat</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://store.primeasset.company/category-accessories</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
-<url><loc>https://store.primeasset.company/brand-trinx</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
-<url><loc>https://store.primeasset.company/brand-galaxy</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://store.primeasset.company/category-electric</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://store.primeasset.company/brand-trinx</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
+<url><loc>https://store.primeasset.company/brand-galaxy</loc><lastmod>2026-12-15</lastmod><priority>0.8</priority></url>
 <url><loc>https://store.primeasset.company/blog-as3ar-el-agal-2026</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-trinx-guide</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-bike-maintenance-home</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-best-speed-bikes</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-bike-care-basics</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-bike-installments</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-bike-size-guide</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-city-vs-mountain</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-kids-bike-prices</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
-<url><loc>https://store.primeasset.company/blog-trinx-prices</loc><lastmod>2026-11-30</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-trinx-guide</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-bike-maintenance-home</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-best-speed-bikes</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-bike-care-basics</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-bike-installments</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-bike-size-guide</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-city-vs-mountain</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-kids-bike-prices</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
+<url><loc>https://store.primeasset.company/blog-trinx-prices</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 <url><loc>https://store.primeasset.company/product-1900001</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://store.primeasset.company/product-1900002</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://store.primeasset.company/product-1900003</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
@@ -105,4 +106,5 @@
 <url><loc>https://store.primeasset.company/product-103</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://store.primeasset.company/product-104</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
 <url><loc>https://store.primeasset.company/product-105</loc><lastmod>2026-11-30</lastmod><priority>0.8</priority></url>
+<url><loc>https://store.primeasset.company/blog-electric-bike-prices</loc><lastmod>2026-12-15</lastmod><priority>0.7</priority></url>
 </urlset>

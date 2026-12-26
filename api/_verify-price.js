@@ -120,7 +120,9 @@ export const OFFICIAL_GOV_SHIPPING = {
     'الأقصر': 150,
     'أسوان': 150,
     'البحر الأحمر': 150,
-    'جنوب سيناء': 150
+    'جنوب سيناء': 150,
+    'شمال سيناء': 150,
+    'الوادي الجديد': 150
 };
 
 export async function verifyOrderPrice(items, claimedTotal, discountCode = '', shippingFee = null, gov = '') {

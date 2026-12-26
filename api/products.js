@@ -92,6 +92,24 @@ function cleanProduct(p, isAdmin = false) {
     };
 }
 
+
+// Dedupe catalog by product id (Firebase may hold duplicate rows from past syncs,
+// which inflated the storefront count e.g. 139 vs the real 77) and hide inactive
+// products from public visitors. Admin still sees everything, deduped.
+function dedupeCatalog(arr, isAdmin = false) {
+    const seen = new Set();
+    const out = [];
+    for (const p of (Array.isArray(arr) ? arr : [])) {
+        if (!p || p.id === undefined || p.id === null) continue;
+        const key = String(p.id);
+        if (seen.has(key)) continue;
+        seen.add(key);
+        if (!isAdmin && p.active === false) continue;
+        out.push(p);
+    }
+    return out;
+}
+
 export default async function handler(req, res) {
     // ─────────────────────────────────────────────────────────────
     // 1. GET: Retrieve Public Products Catalog (Exact stock for Admin only)
@@ -104,7 +122,7 @@ export default async function handler(req, res) {
         try {
             const seededCatalog = await seedCatalogIfEmpty();
             if (seededCatalog && seededCatalog.length > 0) {
-                return res.status(200).json(seededCatalog.map(p => cleanProduct(p, isAdmin)));
+                return res.status(200).json(dedupeCatalog(seededCatalog, isAdmin).map(p => cleanProduct(p, isAdmin)));
             }
         } catch (seedErr) {
             console.warn('[Products API] seedCatalogIfEmpty error:', seedErr.message);
@@ -126,7 +144,7 @@ export default async function handler(req, res) {
                     if (vals.length > 0) arr = vals;
                 }
                 if (arr) {
-                    return res.status(200).json(arr.map(p => cleanProduct(p, isAdmin)));
+                    return res.status(200).json(dedupeCatalog(arr, isAdmin).map(p => cleanProduct(p, isAdmin)));
                 }
             }
         } catch (fbErr) {
@@ -136,7 +154,7 @@ export default async function handler(req, res) {
         // Final fallback: serve local products.json
         const fallback = getLocalProductsFallback();
         if (Array.isArray(fallback) && fallback.length > 0) {
-            return res.status(200).json(fallback.map(p => cleanProduct(p, isAdmin)));
+            return res.status(200).json(dedupeCatalog(fallback, isAdmin).map(p => cleanProduct(p, isAdmin)));
         }
 
         return res.status(200).json([]);

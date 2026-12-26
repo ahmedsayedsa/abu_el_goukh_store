@@ -20,7 +20,7 @@
     
     <style>
         body { font-family: 'Cairo', sans-serif; background-color: #FAFAFA; color: #111111; }
-        .num-font { font-family: 'Outfit', sans-serif; }
+        .num-font { font-family: 'Outfit', 'Cairo', sans-serif; }
     
 :focus-visible{outline:2px solid #1a7f64!important;outline-offset:2px}
 @media (prefers-reduced-motion: reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}}
@@ -102,31 +102,33 @@
                             <label class="block text-xs font-bold text-trek-black mb-1.5">المحافظة <span class="text-trek-red">*</span></label>
                             <select id="cust-gov" required onchange="updateShippingGov()" class="w-full text-xs font-bold px-4 py-3 rounded-xl border border-trek-border focus:border-trek-black focus:ring-1 focus:ring-trek-black outline-none transition bg-trek-cardbg">
                                 <option value="">-- اختر محافظتك --</option>
-                                <option value="القاهرة" data-fee="150" selected>القاهرة (شحن سريع 24 ساعة - 150 ج.م)</option>
-                                <option value="الجيزة" data-fee="150">الجيزة (شحن سريع 24 ساعة - 150 ج.م)</option>
-                                <option value="الإسكندرية" data-fee="250">الإسكندرية (250 ج.م)</option>
-                                <option value="القليوبية" data-fee="200">القليوبية (200 ج.م)</option>
-                                <option value="الشرقية" data-fee="250">الشرقية (250 ج.م)</option>
-                                <option value="الدقهلية" data-fee="250">الدقهلية (المنصورة) (250 ج.م)</option>
-                                <option value="الغربية" data-fee="250">الغربية (طنطا / المحلة) (250 ج.م)</option>
-                                <option value="المنوفية" data-fee="250">المنوفية (250 ج.م)</option>
-                                <option value="البحيرة" data-fee="250">البحيرة (دمنهور) (250 ج.م)</option>
-                                <option value="كفر الشيخ" data-fee="250">كفر الشيخ (250 ج.م)</option>
-                                <option value="دمياط" data-fee="250">دمياط (250 ج.م)</option>
-                                <option value="بورسعيد" data-fee="250">بورسعيد (250 ج.م)</option>
-                                <option value="الإسماعيلية" data-fee="250">الإسماعيلية (250 ج.م)</option>
-                                <option value="السويس" data-fee="250">السويس (250 ج.م)</option>
-                                <option value="الفيوم" data-fee="280">الفيوم (280 ج.م)</option>
-                                <option value="بني سويف" data-fee="300">بني سويف (300 ج.م)</option>
-                                <option value="المنيا" data-fee="320">المنيا (320 ج.م)</option>
-                                <option value="أسيوط" data-fee="350">أسيوط (350 ج.م)</option>
-                                <option value="سوهاج" data-fee="350">سوهاج (350 ج.م)</option>
-                                <option value="قنا" data-fee="350">قنا (350 ج.م)</option>
-                                <option value="الأقصر" data-fee="380">الأقصر (380 ج.م)</option>
-                                <option value="أسوان" data-fee="400">أسوان (400 ج.م)</option>
-                                <option value="البحر الأحمر" data-fee="400">البحر الأحمر (الغردقة) (400 ج.م)</option>
-                                <option value="جنوب سيناء" data-fee="400">جنوب سيناء (شرم الشيخ) (400 ج.م)</option>
-                                <option value="مطروح" data-fee="350">مطروح والساحل الشمالي (350 ج.م)</option>
+                                <option value="القاهرة" data-fee="150">القاهرة (شحن سريع 24 ساعة - 150 ج.م)</option>
+                                <option value="الجيزة" data-fee="150">الجيزة (150 ج.م)</option>
+                                <option value="الإسكندرية" data-fee="150">الإسكندرية (150 ج.م)</option>
+                                <option value="القليوبية" data-fee="150">القليوبية (150 ج.م)</option>
+                                <option value="الشرقية" data-fee="150">الشرقية (150 ج.م)</option>
+                                <option value="الدقهلية" data-fee="150">الدقهلية (150 ج.م)</option>
+                                <option value="الغربية" data-fee="150">الغربية (150 ج.م)</option>
+                                <option value="المنوفية" data-fee="150">المنوفية (150 ج.م)</option>
+                                <option value="البحيرة" data-fee="150">البحيرة (150 ج.م)</option>
+                                <option value="كفر الشيخ" data-fee="150">كفر الشيخ (150 ج.م)</option>
+                                <option value="دمياط" data-fee="150">دمياط (150 ج.م)</option>
+                                <option value="بورسعيد" data-fee="150">بورسعيد (150 ج.م)</option>
+                                <option value="الإسماعيلية" data-fee="150">الإسماعيلية (150 ج.م)</option>
+                                <option value="السويس" data-fee="150">السويس (150 ج.م)</option>
+                                <option value="الفيوم" data-fee="150">الفيوم (150 ج.م)</option>
+                                <option value="بني سويف" data-fee="150">بني سويف (150 ج.م)</option>
+                                <option value="المنيا" data-fee="150">المنيا (150 ج.م)</option>
+                                <option value="أسيوط" data-fee="150">أسيوط (150 ج.م)</option>
+                                <option value="سوهاج" data-fee="150">سوهاج (150 ج.م)</option>
+                                <option value="قنا" data-fee="150">قنا (150 ج.م)</option>
+                                <option value="الأقصر" data-fee="150">الأقصر (150 ج.م)</option>
+                                <option value="أسوان" data-fee="150">أسوان (150 ج.م)</option>
+                                <option value="البحر الأحمر" data-fee="150">البحر الأحمر (150 ج.م)</option>
+                                <option value="جنوب سيناء" data-fee="150">جنوب سيناء (150 ج.م)</option>
+                                <option value="شمال سيناء" data-fee="150">شمال سيناء (150 ج.م)</option>
+                                <option value="الوادي الجديد" data-fee="150">الوادي الجديد (150 ج.م)</option>
+                                <option value="مطروح" data-fee="150">مطروح (150 ج.م)</option>
                             </select>
                         </div>
 
@@ -237,7 +239,7 @@
                             </div>
 
                             <!-- Expandable Dynamic Details Box -->
-                            <div id="instapay-info-box" class="mt-3 pt-3 border-t border-purple-200/80 space-y-2 text-xs bg-purple-50/70 p-3.5 rounded-xl">
+                            <div id="instapay-info-box" style="display:none" class="mt-3 pt-3 border-t border-purple-200/80 space-y-2 text-xs bg-purple-50/70 p-3.5 rounded-xl">
                                 <div class="flex justify-between items-center flex-wrap gap-2">
                                     <span class="font-bold text-trek-black">🟣 عنوان إنستاباي الرسمي (IPA):</span>
                                     <div class="flex items-center gap-1.5">
@@ -451,6 +453,8 @@
         let cart = [];
         let appliedDiscountPercent = 0;
         let shippingFee = 150;
+        let codMaxLimit = 35000;
+        let codEnabled = true;
 
         // SECURITY FIX: HTML entity encoding to prevent Reflected / Stored XSS when injecting
         // product names, specs or URL parameters into the DOM.
@@ -490,6 +494,7 @@
                             if (phoneEl && data.instapay.vodafoneCash) phoneEl.innerText = data.instapay.vodafoneCash;
                             if (notesEl && data.instapay.instructions) notesEl.innerText = data.instapay.instructions;
                         }
+                        if (data.cod) { codEnabled = data.cod.enabled !== false; if (Number(data.cod.maxLimit) > 0) codMaxLimit = Number(data.cod.maxLimit); updateCalculations(); }
                         if (data.gateways) {
                             const paytabsOpt = document.getElementById('paytabs-payment-option');
                             if (paytabsOpt && data.gateways.paytabs !== undefined) {
@@ -517,6 +522,23 @@
         }
 
         // Load cart from localStorage or fallback
+        async function refreshCartPricesFromCatalog() {
+            try {
+                const res = await fetch('/api/products');
+                if (!res.ok) return;
+                const catalog = await res.json();
+                if (!Array.isArray(catalog) || !catalog.length) return;
+                const byId = new Map(catalog.map(p => [String(p.id), p]));
+                let changed = false;
+                cart = cart.filter(item => byId.has(String(item.id))).map(item => {
+                    const fresh = byId.get(String(item.id));
+                    if (Number(fresh.price) > 0 && Number(item.price) !== Number(fresh.price)) changed = true;
+                    return { ...item, price: Number(fresh.price) || item.price, name: fresh.name || item.name, image: fresh.image || item.image };
+                });
+                localStorage.setItem('abu_el_goukh_cart', JSON.stringify(cart));
+                renderCheckoutItems(); updateCalculations();
+            } catch (e) {}
+        }
         function initCheckout() {
             try {
                 const storedCart = localStorage.getItem('abu_el_goukh_cart');
@@ -527,13 +549,16 @@
                 console.error(e);
             }
 
-            if (!cart || cart.length === 0) {
-                cart = [defaultSampleBike];
-            }
+            if (!Array.isArray(cart)) cart = [];
 
             renderCheckoutItems();
             updateCalculations();
             loadLivePaymentConfig();
+            document.querySelectorAll('input[name="payment_method"]').forEach(r => r.addEventListener('change', () => {
+                const box = document.getElementById('instapay-info-box');
+                if (box) box.style.display = (document.querySelector('input[name="payment_method"]:checked')?.value === 'instapay') ? '' : 'none';
+            }));
+            refreshCartPricesFromCatalog();
 
             // Trigger InitiateCheckout E-Commerce Event across active pixels
             if (window.trackStoreEvent && cart.length > 0) {
@@ -619,7 +644,19 @@
         }
 
         function updateCalculations() {
-            const subtotal = cart.reduce((sum, item) => sum + (Number(item.price) || 0), 0);
+            const subtotal = cart.reduce((sum, item) => sum + (Number(item.price) || 0) * Math.max(1, parseInt(item.quantity || 1, 10)), 0);
+            // Enforce COD max limit from admin settings
+            const codRadio = document.querySelector('input[name="payment_method"][value="الدفع عند الاستلام"]');
+            if (codRadio) {
+                const overLimit = !codEnabled || (subtotal + shippingFee) > codMaxLimit;
+                codRadio.disabled = overLimit;
+                const codLabel = codRadio.closest('label');
+                if (codLabel) codLabel.style.opacity = overLimit ? '0.45' : '';
+                if (overLimit && codRadio.checked) {
+                    const alt = document.querySelector('input[name="payment_method"][value="instapay"]');
+                    if (alt) { alt.checked = true; alt.dispatchEvent(new Event('change')); }
+                }
+            }
             let discountAmount = 0;
 
             if (activePromo && activePromo.valid) {

@@ -70,7 +70,7 @@ export default async function handler(req, res) {
                         paytabs: (cfg.paytabs?.enabled !== false) && !!(cfg.paytabs?.profileId || process.env.PAYTABS_PROFILE_ID),
                         paymob: (cfg.paymob?.enabled !== false) && !!(cfg.paymob?.secretKey || cfg.paymob?.apiKey || process.env.PAYMOB_SECRET_KEY || process.env.PAYMOB_API_KEY),
                         fawry: (cfg.fawry?.enabled === true) && !!(cfg.fawry?.merchantCode || process.env.FAWRY_MERCHANT_CODE),
-                        valu: (cfg.paymob?.enabled !== false)
+                        valu: (cfg.paymob?.enabled !== false) && !!(cfg.paymob?.intValu || process.env.PAYMOB_INTEGRATION_ID_VALU) && !!(cfg.paymob?.secretKey || cfg.paymob?.apiKey || process.env.PAYMOB_SECRET_KEY || process.env.PAYMOB_API_KEY)
                     }
                 });
             } catch (e) {

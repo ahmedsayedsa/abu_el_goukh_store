@@ -18,7 +18,7 @@
             background-color: #F8F9FA;
             color: #111111;
         }
-        .num-font { font-family: 'Outfit', sans-serif; }
+        .num-font { font-family: 'Outfit', 'Cairo', sans-serif; }
     </style>
 
     <style id="admin-mobile-fix">
@@ -265,7 +265,7 @@
             <div onclick="switchMainTab('products')" class="bg-white p-5 rounded-2xl border border-trek-border shadow-sm flex items-center justify-between cursor-pointer hover:border-red-400 transition group">
                 <div>
                     <span class="text-xs text-trek-gray font-bold block mb-1">إجمالي العجل والقطع بالمخزن</span>
-                    <span id="stat-total" class="text-2xl font-black text-trek-black num-font">80</span>
+                    <span id="stat-total" class="text-2xl font-black text-trek-black num-font">—</span>
                     <span id="stat-total-units" class="text-[11px] text-emerald-600 font-semibold block mt-1">جاهزة للشحن أونلاين</span>
                 </div>
                 <div class="w-12 h-12 rounded-xl bg-red-50 text-trek-red flex items-center justify-center text-2xl font-bold group-hover:scale-110 transition">
@@ -279,7 +279,7 @@
         <div class="flex items-center gap-3 mb-6 border-b border-trek-border pb-3 flex-wrap">
             <button id="main-tab-products" onclick="switchMainTab('products')" class="px-5 py-3 rounded-xl text-sm font-black bg-trek-black text-white transition flex items-center gap-2 shadow-sm">
                 <span>🚲 المنتجات والمخزون</span>
-                <span class="bg-white/20 text-white text-xs px-2 py-0.5 rounded-full num-font" id="tab-products-badge">80</span>
+                <span class="bg-white/20 text-white text-xs px-2 py-0.5 rounded-full num-font" id="tab-products-badge">—</span>
             </button>
             <button id="main-tab-orders" onclick="switchMainTab('orders')" class="px-5 py-3 rounded-xl text-sm font-bold bg-white text-trek-black border border-trek-border hover:bg-trek-lightgray transition flex items-center gap-2">
                 <span>📦 الطلبات الواردة (E-Commerce Orders)</span>
@@ -312,7 +312,7 @@
         <!-- Filter & Search Toolbar -->
         <div class="bg-white p-4 rounded-2xl border border-trek-border shadow-sm mb-6 flex flex-col sm:flex-row justify-between items-center gap-4">
             <div class="flex items-center gap-2 w-full sm:w-auto">
-                <button onclick="filterTable('all')" id="btn-tab-all" class="px-4 py-2 rounded-xl text-xs font-bold bg-trek-black text-white transition">الكل (62)</button>
+                <button onclick="filterTable('all')" id="btn-tab-all" class="px-4 py-2 rounded-xl text-xs font-bold bg-trek-black text-white transition">الكل (—)</button>
                 <button onclick="filterTable('mountain')" id="btn-tab-mountain" class="px-4 py-2 rounded-xl text-xs font-bold bg-trek-lightgray hover:bg-gray-200 text-trek-black transition">جبلي</button>
                 <button onclick="filterTable('road')" id="btn-tab-road" class="px-4 py-2 rounded-xl text-xs font-bold bg-trek-lightgray hover:bg-gray-200 text-trek-black transition">سرعة وطريق</button>
                 <button onclick="filterTable('kids')" id="btn-tab-kids" class="px-4 py-2 rounded-xl text-xs font-bold bg-trek-lightgray hover:bg-gray-200 text-trek-black transition">أطفال وبناتي</button>
@@ -1331,6 +1331,10 @@
                             <option value="road">دراجات سرعة وطريق (Road / Race)</option>
                             <option value="kids">دراجات أطفال وبناتي (Kids)</option>
                             <option value="fat">دبابات وفات بايك (Fat Bikes)</option>
+                            <option value="electric">دراجات كهربائية (Electric)</option>
+                            <option value="city">دراجات مدينة (City)</option>
+                            <option value="folding">دراجات قابلة للطي (Folding)</option>
+                            <option value="accessories">إكسسوارات وقطع غيار (Accessories)</option>
                         </select>
                     </div>
                     <div>
@@ -2597,7 +2601,7 @@
             let filtered = products;
 
             if (currentFilter !== 'all') {
-                filtered = filtered.filter(p => p.category === currentFilter);
+                filtered = filtered.filter(p => (p.cat_key || p.category) === currentFilter);
             }
 
             const query = document.getElementById('search-input').value.trim().toLowerCase();
@@ -2790,7 +2794,7 @@
             document.getElementById('input-price').value = p.price;
             const skuInput = document.getElementById('input-sku');
             if (skuInput) skuInput.value = p.sku || ('ABU-' + p.id);
-            document.getElementById('input-category').value = p.category;
+            document.getElementById('input-category').value = p.cat_key || ({'دراجات جبلية':'mountain','دراجات سرعة وطريق':'road','دراجات أطفال وبناتي':'kids','دراجات أطفال':'kids','دبابات وفات بايك':'fat','دراجات كهربائية':'electric','دراجات مدينة':'city','دراجات قابلة للطي':'folding','إكسسوارات وقطع غيار':'accessories'}[p.category]) || (['mountain','road','kids','fat','electric','city','folding','accessories'].includes(p.category) ? p.category : 'mountain');
             document.getElementById('input-size').value = p.size || '26';
             document.getElementById('input-gears').value = p.gears || '';
             document.getElementById('input-frame').value = p.frame || '';
@@ -2913,7 +2917,7 @@
                 if (index !== -1) {
                     updatedProducts[index] = {
                         ...updatedProducts[index],
-                        name, price, category, size, gears, frame, metaDescription, image,
+                        name, price, cat_key: category, category: ({mountain:'دراجات جبلية',road:'دراجات سرعة وطريق',kids:'دراجات أطفال وبناتي',fat:'دبابات وفات بايك',electric:'دراجات كهربائية',city:'دراجات مدينة',folding:'دراجات قابلة للطي',accessories:'إكسسوارات وقطع غيار'}[category] || category), size, gears, frame, metaDescription, image,
                         stock, badge, images,
                         sku: sku || updatedProducts[index].sku || `ABU-${editId}`
                     };
@@ -2923,7 +2927,7 @@
                 const newId = updatedProducts.length > 0 ? Math.max(...updatedProducts.map(p => Number(p.id) || 0)) + 1 : 1;
                 updatedProducts.unshift({
                     id: newId,
-                    name, price, category, size, gears, frame, metaDescription, image,
+                    name, price, cat_key: category, category: ({mountain:'دراجات جبلية',road:'دراجات سرعة وطريق',kids:'دراجات أطفال وبناتي',fat:'دبابات وفات بايك',electric:'دراجات كهربائية',city:'دراجات مدينة',folding:'دراجات قابلة للطي',accessories:'إكسسوارات وقطع غيار'}[category] || category), size, gears, frame, metaDescription, image,
                     stock, badge, images,
                     sku: sku || `ABU-${newId}`,
                     active: true

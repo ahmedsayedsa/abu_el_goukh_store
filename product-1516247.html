@@ -1409,10 +1409,17 @@ updateCartUI();
 const urlParams = new URLSearchParams(window.location.search);
 let targetId = Number(urlParams.get('id'));
 if (!targetId) {
-const match = window.location.pathname.match(/product-(\d+)\.html/);
+const match = window.location.pathname.match(/product-(\d+)(?:\.html)?\/?$/);
 if (match) targetId = Number(match[1]);
 }
-currentProduct = allLoadedProducts.find(p => p.id === targetId) || allLoadedProducts[0];
+currentProduct = allLoadedProducts.find(p => Number(p.id) === targetId) || null;
+if (!currentProduct && targetId) {
+const staticTitle = (document.getElementById('product-title') || {}).innerText || '';
+const staticPrice = Number(((document.getElementById('product-price') || {}).innerText || '').replace(/[^0-9.]/g, ''));
+if (staticTitle && staticPrice > 0) {
+currentProduct = { id: targetId, name: staticTitle.trim(), price: staticPrice, category: ((document.getElementById('breadcrumb-category') || {}).innerText || '').trim(), image: (document.getElementById('product-main-image') || {}).src || '', sku: ((document.getElementById('product-sku') || {}).innerText || '').trim(), stock: 1, inStock: true };
+}
+}
 if (!currentProduct) {
 alert('لم يتم العثور على الدراجة المطلوبة');
 window.location.href = 'shop.html';

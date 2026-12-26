@@ -385,6 +385,11 @@
    "source": "/shipping-policy",
    "destination": "/shipping",
    "permanent": true
+  },
+  {
+   "source": "/about-us",
+   "destination": "/about",
+   "permanent": true
   }
  ],
  "headers": [

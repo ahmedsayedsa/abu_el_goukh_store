@@ -390,6 +390,16 @@
    "source": "/about-us",
    "destination": "/about",
    "permanent": true
+  },
+  {
+   "source": "/cart",
+   "destination": "/shop",
+   "permanent": false
+  },
+  {
+   "source": "/my-account",
+   "destination": "/shop",
+   "permanent": false
   }
  ],
  "headers": [
@@ -413,6 +423,34 @@
      "value": "SAMEORIGIN"
     }
    ]
+  },
+  {
+   "source": "/admin",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    }
+   ]
+  },
+  {
+   "source": "/checkout",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    }
+   ]
+  },
+  {
+   "source": "/track-order",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    }
+   ]
   }
- ]
+ ],
+ "trailingSlash": false
 }

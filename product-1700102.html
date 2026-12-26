@@ -1161,6 +1161,41 @@ drawer.classList.add('-translate-x-full');
 overlay.classList.add('hidden');
 }
 }
+
+function cartLineKey(item){return String(item.id)+'|'+String(item.name)+'|'+String(item.price);}
+function cartGroupedLines(){
+const groups=[];const seen={};
+cart.forEach((item,idx)=>{
+const key=cartLineKey(item);
+const qty=Math.max(1,parseInt(item.quantity||1,10)||1);
+if(seen[key]!==undefined){groups[seen[key]].qty+=qty;groups[seen[key]].indexes.push(idx);}
+else{seen[key]=groups.length;groups.push({item:item,qty:qty,firstIndex:idx,indexes:[idx]});}
+});
+return groups;
+}
+function changeCartQty(firstIndex,delta){
+const item=cart[firstIndex];if(!item)return;
+if(delta>0){const copy=Object.assign({},item);copy.quantity=1;cart.push(copy);}
+else{
+const key=cartLineKey(item);
+for(let i=cart.length-1;i>=0;i--){
+if(cartLineKey(cart[i])===key){
+const q=Math.max(1,parseInt(cart[i].quantity||1,10)||1);
+if(q>1){cart[i].quantity=q-1;}else{cart.splice(i,1);}
+break;
+}
+}
+}
+localStorage.setItem('abu_el_goukh_cart',JSON.stringify(cart));
+updateCartUI();
+}
+function removeCartLine(firstIndex){
+const item=cart[firstIndex];if(!item)return;
+const key=cartLineKey(item);
+cart=cart.filter(it=>cartLineKey(it)!==key);
+localStorage.setItem('abu_el_goukh_cart',JSON.stringify(cart));
+updateCartUI();
+}
 function updateCartUI() {
 const counter = document.getElementById('cart-counter');
 if (counter) counter.innerText = cart.length;
@@ -1175,10 +1210,11 @@ if (totalEl) totalEl.innerText = '0 ج.م';
 return;
 }
 let sum = 0;
-list.innerHTML = cart.map((item, index) => {
-sum += Number(item.price);
+list.innerHTML = cartGroupedLines().map((g) => {
+const item = g.item;
+sum += Number(item.price) * g.qty;
 return `
-<div class="py-3 flex items-center justify-between gap-3 text-xs"><img loading="lazy" src="${item.image}" alt="${escapeHtml(item.name || 'منتج')}" class="w-12 h-12 object-contain bg-trek-lightgray p-1 rounded-lg"><div class="flex-grow"><h4 class="font-bold text-trek-black line-clamp-1">${item.name}</h4><span class="text-trek-gray num-font font-bold">${fmt(item.price)} ج.م</span></div><button onclick="removeFromCart(${index})" class="text-red-500 hover:text-red-700 text-sm font-bold p-1">✕</button></div>
+<div class="py-3 flex items-center justify-between gap-3 text-xs"><img loading="lazy" src="${item.image}" alt="${escapeHtml(item.name || 'منتج')}" class="w-12 h-12 object-contain bg-trek-lightgray p-1 rounded-lg"><div class="flex-grow"><h4 class="font-bold text-trek-black line-clamp-1">${escapeHtml(item.name || 'منتج')}</h4><span class="text-trek-gray num-font font-bold">${fmt(item.price)} ج.م</span><div class="flex items-center gap-1 mt-1"><button onclick="changeCartQty(${g.firstIndex},-1)" aria-label="تقليل الكمية" class="w-6 h-6 rounded-full bg-white border border-trek-border font-black text-xs leading-none">−</button><span class="text-xs font-black num-font min-w-[20px] text-center">${g.qty}</span><button onclick="changeCartQty(${g.firstIndex},1)" aria-label="زيادة الكمية" class="w-6 h-6 rounded-full bg-white border border-trek-border font-black text-xs leading-none">+</button></div></div><button onclick="removeCartLine(${g.firstIndex})" aria-label="حذف المنتج" class="text-red-500 hover:text-red-700 text-sm font-bold p-1">✕</button></div>
 `;
 }).join('');
 if (totalEl) totalEl.innerText = fmt(sum) + ' ج.م';

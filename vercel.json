@@ -2,6 +2,17 @@
  "cleanUrls": true,
  "redirects": [
   {
+   "source": "/",
+   "has": [
+    {
+     "type": "host",
+     "value": "abu-el-goukh-store.vercel.app"
+    }
+   ],
+   "destination": "https://store.primeasset.company/",
+   "permanent": true
+  },
+  {
    "source": "/:path*",
    "has": [
     {

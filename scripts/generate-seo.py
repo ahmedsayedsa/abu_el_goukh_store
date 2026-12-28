@@ -39,7 +39,7 @@ def url_of(slug):
 
 
 def indexable_pages():
-    redirects = {r["source"] for r in json.loads(read("vercel.json"))["redirects"]}
+    redirects = {r["source"] for r in json.loads(read("vercel.json"))["redirects"] if not r.get("has")}  # host redirects (vercel.app) do not deindex canonical pages
     pages = {}
     for fname in sorted(os.listdir(ROOT)):
         if not fname.endswith(".html"):

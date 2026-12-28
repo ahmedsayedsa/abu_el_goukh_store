@@ -1,0 +1,551 @@
+{
+ "_order": [
+  "/",
+  "/shop",
+  "/blog",
+  "/warranty",
+  "/shipping",
+  "/returns-policy",
+  "/contact",
+  "/about",
+  "/privacy",
+  "/terms",
+  "/category-mountain",
+  "/category-road",
+  "/category-kids",
+  "/category-fat",
+  "/category-accessories",
+  "/category-electric",
+  "/brand-trinx",
+  "/brand-galaxy",
+  "/blog-as3ar-el-agal-2026",
+  "/blog-trinx-guide",
+  "/blog-bike-maintenance-home",
+  "/blog-best-speed-bikes",
+  "/blog-bike-care-basics",
+  "/blog-bike-installments",
+  "/blog-bike-size-guide",
+  "/blog-city-vs-mountain",
+  "/blog-kids-bike-prices",
+  "/blog-trinx-prices",
+  "/product-1900001",
+  "/product-1900002",
+  "/product-1900003",
+  "/product-1900004",
+  "/product-1900005",
+  "/product-1900006",
+  "/product-1900007",
+  "/product-1900008",
+  "/product-1900009",
+  "/product-1900010",
+  "/product-1900011",
+  "/product-1900012",
+  "/product-1900013",
+  "/product-1900014",
+  "/product-1900015",
+  "/product-1900016",
+  "/product-1900017",
+  "/product-1900018",
+  "/product-1900019",
+  "/product-1900020",
+  "/product-1900021",
+  "/product-1900022",
+  "/product-1900023",
+  "/product-1900024",
+  "/product-1900025",
+  "/product-1900026",
+  "/product-1900027",
+  "/product-1900029",
+  "/product-1900030",
+  "/product-1900031",
+  "/product-1900032",
+  "/product-1900033",
+  "/product-1900034",
+  "/product-1900035",
+  "/product-1900036",
+  "/product-1900037",
+  "/product-1900038",
+  "/product-1900039",
+  "/product-1900040",
+  "/product-1900041",
+  "/product-1900042",
+  "/product-1900043",
+  "/product-1900044",
+  "/product-1900045",
+  "/product-1900046",
+  "/product-1900047",
+  "/product-1900048",
+  "/product-1900049",
+  "/product-1900050",
+  "/product-1900051",
+  "/product-1900052",
+  "/product-1900053",
+  "/product-1900054",
+  "/product-1900055",
+  "/product-1900056",
+  "/product-1900057",
+  "/product-1900058",
+  "/product-1900059",
+  "/product-1900060",
+  "/product-1900061",
+  "/product-1900062",
+  "/product-1900063",
+  "/product-1900064",
+  "/product-1900065",
+  "/product-1900066",
+  "/product-1900067",
+  "/product-1900068",
+  "/product-1900069",
+  "/product-1900070",
+  "/product-1900071",
+  "/product-1900072",
+  "/product-1900073",
+  "/product-101",
+  "/product-102",
+  "/product-103",
+  "/product-104",
+  "/product-105",
+  "/blog-electric-bike-prices",
+  "/prices-infographic-2026",
+  "/bike-size-chart",
+  "/abu-el-goukh-prices"
+ ],
+ "pages": {
+  "/": {
+   "lastmod": "2026-12-28",
+   "priority": "1.0"
+  },
+  "/shop": {
+   "lastmod": "2026-12-15",
+   "priority": "0.9"
+  },
+  "/blog": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/warranty": {
+   "lastmod": "2026-11-30",
+   "priority": "0.6"
+  },
+  "/shipping": {
+   "lastmod": "2026-11-30",
+   "priority": "0.6"
+  },
+  "/returns-policy": {
+   "lastmod": "2026-11-30",
+   "priority": "0.6"
+  },
+  "/contact": {
+   "lastmod": "2026-12-15",
+   "priority": "0.6"
+  },
+  "/about": {
+   "lastmod": "2026-12-15",
+   "priority": "0.6"
+  },
+  "/privacy": {
+   "lastmod": "2026-11-30",
+   "priority": "0.6"
+  },
+  "/terms": {
+   "lastmod": "2026-11-30",
+   "priority": "0.6"
+  },
+  "/category-mountain": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/category-road": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/category-kids": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/category-fat": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/category-accessories": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/category-electric": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/brand-trinx": {
+   "lastmod": "2026-12-15",
+   "priority": "0.8"
+  },
+  "/brand-galaxy": {
+   "lastmod": "2026-12-15",
+   "priority": "0.8"
+  },
+  "/blog-as3ar-el-agal-2026": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-trinx-guide": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-bike-maintenance-home": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-best-speed-bikes": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-bike-care-basics": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-bike-installments": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-bike-size-guide": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-city-vs-mountain": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-kids-bike-prices": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/blog-trinx-prices": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/product-1900001": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900002": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900003": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900004": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900005": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900006": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900007": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900008": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900009": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900010": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900011": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900012": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900013": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900014": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900015": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900016": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900017": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900018": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900019": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900020": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900021": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900022": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900023": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900024": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900025": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900026": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900027": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900029": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900030": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900031": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900032": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900033": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900034": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900035": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900036": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900037": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900038": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900039": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900040": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900041": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900042": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900043": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900044": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900045": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900046": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900047": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900048": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900049": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900050": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900051": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900052": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900053": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900054": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900055": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900056": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900057": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900058": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900059": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900060": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900061": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900062": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900063": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900064": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900065": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900066": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900067": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900068": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900069": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900070": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900071": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900072": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-1900073": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-101": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-102": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-103": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-104": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/product-105": {
+   "lastmod": "2026-12-28",
+   "priority": "0.8"
+  },
+  "/blog-electric-bike-prices": {
+   "lastmod": "2026-12-28",
+   "priority": "0.7"
+  },
+  "/prices-infographic-2026": {
+   "lastmod": "2026-12-15",
+   "priority": "0.8"
+  },
+  "/bike-size-chart": {
+   "lastmod": "2026-12-15",
+   "priority": "0.8"
+  },
+  "/abu-el-goukh-prices": {
+   "lastmod": "2026-12-15",
+   "priority": "0.9"
+  }
+ }
+}

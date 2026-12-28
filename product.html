@@ -1305,8 +1305,7 @@ return `
 }).join('');
 }
 function injectProductJsonLd(product) {
-const existing = document.getElementById('product-jsonld');
-if (existing) existing.remove();
+const existing = document.getElementById('static-product-jsonld') || document.getElementById('product-jsonld');
 const price = Number(product.price) || 0;
 const stock = Number(product.stock !== undefined ? product.stock : 10);
 const images = (product.images && product.images.length > 0) ? product.images : [product.image];
@@ -1334,13 +1333,13 @@ const reviewsArr = (product.reviews && Array.isArray(product.reviews)) ? product
 if (reviewsArr.length > 0) {
 const avgRating = reviewsArr.reduce(function(s, r){ return s + Number(r.rating); }, 0) / reviewsArr.length;
 jsonLd.aggregateRating = { "@type": "AggregateRating", "ratingValue": Math.round(avgRating * 10) / 10, "reviewCount": reviewsArr.length };
-jsonLd.review = reviewsArr.map(function(r){ var rev = { "@type": "Review", "author": { "@type": "Person", "name": r.name || "عميل" }, "reviewRating": { "@type": "Rating", "ratingValue": Number(r.rating) }, "reviewBody": r.comment || "" }; if (r.date) rev.datePublished = r.date; return rev; });
+jsonLd.review = reviewsArr.map(function(r){ var rev = { "@type": "Review", "author": { "@type": "Person", "name": r.name || r.author || "عميل" }, "reviewRating": { "@type": "Rating", "ratingValue": Number(r.rating) }, "reviewBody": r.comment || r.text || "" }; if (r.date) rev.datePublished = r.date; return rev; });
 }
-const script = document.createElement('script');
+const script = existing || document.createElement('script');
 script.type = 'application/ld+json';
-script.id = 'product-jsonld';
+script.id = 'static-product-jsonld';
 script.textContent = JSON.stringify(jsonLd);
-document.head.appendChild(script);
+if (!existing) document.head.appendChild(script);
 }
 // Tab Switching
 function switchTab(tabId) {

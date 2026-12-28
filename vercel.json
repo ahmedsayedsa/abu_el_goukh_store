@@ -2,6 +2,17 @@
  "cleanUrls": true,
  "redirects": [
   {
+   "source": "/:path*",
+   "has": [
+    {
+     "type": "host",
+     "value": "abu-el-goukh-store.vercel.app"
+    }
+   ],
+   "destination": "https://store.primeasset.company/:path*",
+   "permanent": true
+  },
+  {
    "source": "/product-1700101",
    "destination": "/category-mountain",
    "permanent": true

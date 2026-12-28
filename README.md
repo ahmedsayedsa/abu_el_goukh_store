@@ -83,3 +83,12 @@ PAYTABS_SERVER_KEY=...
 
 ---
 © 2026 شركة أبو الجوخ لتجارة الدراجات الهوائية (تأسست 1925) - جميع الحقوق محفوظة.
+
+## مصدر الحقيقة الوحيد (Source of Truth) — 2026-12-28
+
+- **الريبو الرسمي الوحيد:** `ahmedsayedsa/abu_el_goukh_store` فرع **`master`** (النشر على Vercel منه، و`cleanUrls: true` في `vercel.json` إلزامي).
+- النسخ المحلية القديمة (`abu_el_goukh_store` المحلي المتأخر، `store-seo-exec`، `store-fix-2026-12-26`) **لقطات تاريخية لا يُنشر منها أبدًا** — أي تعديل يبدأ من نسخة حديثة من `master`.
+- **المنتجات والأسعار:** `products.json` (77 منتج). لا تغيير سعر إلا منه وبقرار صريح.
+- **قبل أي نشر:** شغّل `python3 scripts/generate-seo.py` — يولّد `sitemap.xml` و`llms.txt` و`llms-full.txt` من الصفحات القابلة للفهرسة (canonical ذاتي + ليست noindex + ليست redirect) ومن `products.json`، ويفشل لو سعر schema منتج خالف `products.json` أو صفحة جديدة بلا تاريخ في `scripts/seo-lastmod.json`.
+- **التواريخ:** `lastmod` في `scripts/seo-lastmod.json` يتغير فقط عند تغير محتوى/سعر الصفحة فعليًا — ممنوع رفع التواريخ بالجملة أو زرع «محدث [شهر]» في النصوص.
+- **الدومين الرسمي:** `store.primeasset.company` فقط؛ `abu-el-goukh-store.vercel.app` يحوّل 301 إليه من `vercel.json`.
